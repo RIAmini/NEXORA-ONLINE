@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXORA Systems</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: white;
+            text-align: center;
+        }
+
+        header {
+            padding: 80px 20px;
+        }
+
+        h1 {
+            color: #38bdf8;
+            font-size: 48px;
+        }
+
+        p {
+            color: #cbd5e1;
+            line-height: 1.7;
+        }
+
+        .contenedor {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .tarjetas {
+            display: grid;
+            grid-template-columns: repeat(
+                auto-fit,
+                minmax(220px, 1fr)
+            );
+            gap: 20px;
+        }
+
+        .tarjeta {
+            background: #1e293b;
+            padding: 30px;
+            border-radius: 15px;
+        }
+
+        .etiqueta {
+            color: #38bdf8;
+            font-weight: bold;
+        }
+
+        footer {
+            padding: 40px 20px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>NEXORA Systems</h1>
+
+        <p>
+            Software inteligente para simplificar
+            la gestión de pequeñas empresas.
+        </p>
+
+        <p class="etiqueta">
+            Proyecto en desarrollo
+        </p>
+    </header>
+
+    <main class="contenedor">
+
+        <h2>¿Qué estamos construyendo?</h2>
+
+        <div class="tarjetas">
+
+            <div class="tarjeta">
+                <h3>👥 Clientes</h3>
+                <p>
+                    Organiza la información de tus clientes
+                    desde una plataforma sencilla.
+                </p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>📅 Reservas</h3>
+                <p>
+                    Gestiona citas y consulta
+                    un calendario interactivo.
+                </p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>🔔 Automatizaciones</h3>
+                <p>
+                    Detecta conflictos entre reservas
+                    y consulta recordatorios.
+                </p>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        NEXORA Systems | Próximamente
+    </footer>
+
+</body>
+</html>
